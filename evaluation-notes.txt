@@ -1,0 +1,20 @@
+Xolution Inclusive Assistant — IRIS 5 Hackathon
+Developer: Miguel Angel Chavez Pimentel / APPXOLUTION
+December 28, 2026
+
+Free evaluation:
+1. Replay order pickup or item return (recorded real IRIS 5 result).
+2. Review the English translation; select the correct service need.
+3. Check confirmation to simulate agreement in the fictional scenario.
+4. Confirm request, edit the staff reply, add response, and export the session.
+5. Clear the session. No checkout, real action, or persistent personal data.
+
+Both recorded examples were tested with Sign-Speak avatar generation (slg.3.md) and IRIS 5 Glance translation (iris.5.glance).
+A: Generation slggen_a0bd095f665b4bf3833cce176aa886db.
+Input: Hello, I am here to pick up my order.
+Output: Hello, I'm here to pick up my order.
+B: Generation slggen_a485249d4a3841319c83556100b1a1fb.
+Translation slrtx_933a548915144ca4ab65aa46eb2fef90.
+Input: Can I return this item?
+Output: Can I return this thing?
+The recorded output is not a new API request. It is not evidence of accuracy on human signing. No real purchases or refunds occur. Free promotional balance after tests: USD 99.96. For fresh live API requests, use your own capped publishable key. Offer a qualified interpreter where needed.

@@ -1,0 +1,100 @@
+1
+00:00:00,300 --> 00:00:03,141
+Every customer deserves to be understood.
+
+2
+00:00:03,141 --> 00:00:07,403
+Xolution Inclusive Assistant, developed by Miguel Angel Chavez
+Pimentel
+
+3
+00:00:07,403 --> 00:00:11,665
+at Appxolution, helps American Sign Language users and retail
+
+4
+00:00:11,665 --> 00:00:15,926
+staff communicate about everyday requests, while keeping people in
+
+5
+00:00:15,926 --> 00:00:16,400
+control.
+
+6
+00:00:17,300 --> 00:00:21,350
+At the service desk, a customer can provide a
+
+7
+00:00:21,350 --> 00:00:24,950
+short authorized signing video, or type a message.
+
+8
+00:00:24,950 --> 00:00:29,000
+Sign Speak's Iris Five Glance model translates the video
+
+9
+00:00:29,000 --> 00:00:33,050
+into English. The customer and staff review and correct
+
+10
+00:00:33,050 --> 00:00:34,400
+the result together.
+
+11
+00:00:35,300 --> 00:00:39,587
+Here are two real technical tests using AI generated
+
+12
+00:00:39,587 --> 00:00:43,874
+signing samples. The first recognized a request to pick
+
+13
+00:00:43,874 --> 00:00:48,161
+up an order. The second returned, can I return
+
+14
+00:00:48,161 --> 00:00:52,447
+this thing? Both preserved the intended service request in
+
+15
+00:00:52,447 --> 00:00:53,400
+these examples.
+
+16
+00:00:54,300 --> 00:00:58,587
+In the free evaluation, replay either recorded result, select
+
+17
+00:00:58,587 --> 00:01:01,921
+the service need, and confirm the meaning.
+
+18
+00:01:01,921 --> 00:01:06,208
+The staff member can edit a suggested response and
+
+19
+00:01:06,208 --> 00:01:08,589
+add it to the conversation.
+
+20
+00:01:08,589 --> 00:01:12,400
+No purchases, refunds, or inventory updates happen automatically.
+
+21
+00:01:13,300 --> 00:01:17,459
+This is a prototype, not a substitute for a
+
+22
+00:01:17,459 --> 00:01:21,619
+qualified interpreter. The tests do not establish accuracy with
+
+23
+00:01:21,619 --> 00:01:25,778
+human signers. Live requests can use a capped publishable
+
+24
+00:01:25,778 --> 00:01:29,938
+key. Thank you for exploring a more accessible service
+
+25
+00:01:29,938 --> 00:01:30,400
+experience.
