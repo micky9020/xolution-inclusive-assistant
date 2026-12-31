@@ -72,3 +72,6 @@ A repeat of the return scenario also completed successfully (third real round tr
 ## Video walkthrough
 
 [Download the 1:31 English demo video](Xolution_Inclusive_Assistant_IRIS5_Demo.mp4) (MP4, with AI narration and English subtitles). [Caption file](Xolution_Inclusive_Assistant_Captions.en.srt). The video shows the prototype, recorded outputs and the repeat synthetic signing sample; it does not claim accuracy on human signers.
+
+
+The public YouTube version of the demo is available at https://youtu.be/ad_hVLnefMA (published December 28, 2026). The video demonstrates the synthetic-sample workflow described above.
